@@ -1,0 +1,4 @@
+config, avg_return, avg_length, success_rate
+QL_sparse,-168.375,168.38,78.00%
+QL_potential,-149.93,163.98,89.40%
+SARSA_potential,-141.379,156.9,93.60%
